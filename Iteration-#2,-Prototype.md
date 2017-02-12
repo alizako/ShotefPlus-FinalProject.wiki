@@ -1,6 +1,20 @@
+### Tasks:
 
-| Task                          | Status|
-| ------------------------------|-------|
-|                               |       |
-|                               |       |
-|                               |       |
+**Main Goal:** Finish Developing the Visual Layer of the App
+
+| Task                                          | Status      |
+| ----------------------------------------------| ------------|
+| Main Menu                                     | Done        |
+| Sign In/ Sign Up Screens                     | Done        |
+| Price Offers Screen                       | Done        |
+| Customers Screen   | Done        |
+| Expenses Screen   | Done        |
+| Works Screen   | Done        |
+| Receipts Screen   | Done        |
+| Settings Screen   | Done        |
+| Menu-Bar Screen   | Done        |
+| Search Screen   | Not Completed |
+| Generate Charts Screen   | Not Completed |
+| Generate Reports Screen   | Not Completed |
+
+**Due Date:** Feb 12, 2017
