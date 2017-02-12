@@ -6,7 +6,7 @@ Project is written in Android Studio version #2.2.2 with the following languages
 * XML
 * SQL
 
-## Tools & Library:
+## Tools & Libraries:
 * Json
 * [MPAndroidCharts](https://github.com/PhilJay/MPAndroidChart)
 * [Create and Display PDF](http://androidsrc.net/create-and-display-pdf-within-android-application/)
