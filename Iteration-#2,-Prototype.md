@@ -20,5 +20,7 @@
 
 ### Diagrams:
 **Class Diagram**
+![](https://github.com/alizako/ShotefPlus-FinalProject/blob/master/ScreenShots/classDiagram.jpg)
 
 **Use Case Diagram**
+![](https://github.com/alizako/ShotefPlus-FinalProject/blob/master/ScreenShots/UC.jpg)
