@@ -19,6 +19,9 @@
 **Due Date:** Feb 12, 2017
 
 ### Diagrams:
+
+**Main Screens Diagram**
+![](https://github.com/alizako/ShotefPlus-FinalProject/blob/master/ScreenShots/mainScreensDiagramNew.jpg)
 **Class Diagram**
 ![](https://github.com/alizako/ShotefPlus-FinalProject/blob/master/ScreenShots/classDiagram.jpg)
 
