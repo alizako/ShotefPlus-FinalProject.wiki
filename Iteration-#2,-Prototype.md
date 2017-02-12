@@ -18,12 +18,13 @@
 
 **Due Date:** Feb 12, 2017
 
-### Diagrams:
+## Diagrams:
 
-**Main Screens Diagram**
+### Main Screens Diagram 
 ![](https://github.com/alizako/ShotefPlus-FinalProject/blob/master/ScreenShots/mainScreensDiagramNew.jpg)
-**Class Diagram**
+
+### Class Diagram 
 ![](https://github.com/alizako/ShotefPlus-FinalProject/blob/master/ScreenShots/classDiagram.jpg)
 
-**Use Case Diagram**
+### Use Case Diagram
 ![](https://github.com/alizako/ShotefPlus-FinalProject/blob/master/ScreenShots/UC.jpg)
