@@ -17,3 +17,8 @@
 | Generate Reports Screen   | Not Completed |
 
 **Due Date:** Feb 12, 2017
+
+### Diagrams:
+** Class Diagram **
+
+** Use Case Diagram
