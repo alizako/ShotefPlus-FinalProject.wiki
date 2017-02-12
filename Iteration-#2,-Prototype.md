@@ -19,6 +19,6 @@
 **Due Date:** Feb 12, 2017
 
 ### Diagrams:
-** Class Diagram **
+**Class Diagram**
 
-** Use Case Diagram
+**Use Case Diagram**
