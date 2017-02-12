@@ -1,8 +1,7 @@
-### Tasks:
+#
+### Main Goal: Finish Developing the Visual Layer of the App
 
-**Main Goal:** Finish Developing the Visual Layer of the App
-
-| Task                                          | Status      |
+| Screens                                          | Status      |
 | ----------------------------------------------| ------------|
 | Main Menu                                     | Done        |
 | Sign In/ Sign Up Screens                     | Done        |
