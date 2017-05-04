@@ -1,5 +1,5 @@
 #
-### Main Goal: Finish Developing the **Visual Layers** of the App
+### Main Goal: Finish Developing the _Visual Layers_ of the App
 
 | Screens                                          | Status      |
 | ----------------------------------------------| ------------|
