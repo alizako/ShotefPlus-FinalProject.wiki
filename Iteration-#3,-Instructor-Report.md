@@ -30,11 +30,10 @@
 
 | Task                                          | Status      |
 | ----------------------------------------------| ------------|
-|[Prototype Movie](https://vimeo.com/203690784)| Done        |
-| Write the Prototype Report                     | Done        |
+| Write the Instructor Report                     | Done        |
 
 ##
 
-**Due Date:** May 4th, 2017
+**Due Date:** May 4, 2017
 
 ##
