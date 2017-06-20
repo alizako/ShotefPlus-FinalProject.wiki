@@ -20,6 +20,7 @@ This Android Application is designed for the use of little businesses to manage 
 * [Iteration #0, Project Kickoff](https://github.com/alizako/ShotefPlus-FinalProject/wiki/Iteration-%230,-Project-Kickoff)
 * [Iteration #1, Proposal](https://github.com/alizako/ShotefPlus-FinalProject/wiki/Iteration-%231,-Proposal)
 * [Iteration #2, Prototype](https://github.com/alizako/ShotefPlus-FinalProject/wiki/Iteration-%232,-Prototype)
-
+* [Iteration #3, Instructor Report]
+* [Iteration #4, Implementation]
 
 
