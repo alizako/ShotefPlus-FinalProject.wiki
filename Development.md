@@ -4,7 +4,6 @@ Project is written in Android Studio version #2.2.2 with the following languages
 
 * Java
 * XML
-* SQL
 
 ### Tools & Libraries:
 * Json
